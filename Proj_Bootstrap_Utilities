@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document1</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</head>
+<body>
+<h1 style="color:red;text-align:center;">Username_5961</h1>
+<div class="container">
+    <div class="container">
+    <div class="card" style="width:15rem;">
+    <img class="card-img-top" src="https://t3.ftcdn.net/jpg/03/46/83/96/360_F_346839683_6nAPzbhpSkIpb8pmAwufkC7c5eD7wYws.jpg" alt="Card image cap">
+    <div class="card-body">
+        <h5 class="card-title">Username</h5>
+        <p class="card-text">Loves playing video games </p>
+        <a href="https://www.codingal.com/student/dashboard/classes/49411522/" class="btn btn-primary">See Profile </a>
+    </div>
+    </div>
+</div>
+
+loading.....<br>
+<div class="spinner-border"></div>
+<div class="container">
+   
+    <ul class="pagination">
+        <li class="page-item">
+            <a class="page-link" href="#">Previous</a>
+        </li>
+        <li class="page-item">
+            <a class="page-link" href="https://brawlstars.fandom.com/wiki/Brawl_Stars_Wiki">1</a>
+        </li>
+        <li class="page-item">
+            <a class="page-link" href="https://supercell.com/en/">2</a>
+        </li>
+        <li class="page-item">
+            <a class="page-link" href="https://supercell.com/en/games/brawlstars/">3</a>
+        </li>
+        <li class="page-item"><a class="page-link" href="#">Next</a></li>
+    </ul>
+</div>
+
+</body
